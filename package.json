@@ -12,9 +12,11 @@
     "framer": "unframer 03046bfe085c4bb3 --outDir src/framer"
   },
   "dependencies": {
+    "@emotion/hash": "^0.8.0",
+    "@motionone/dom": "^10.13.1",
     "react": "latest",
-    "unframer": "latest",
-    "react-dom": "latest"
+    "react-dom": "latest",
+    "unframer": "latest"
   },
   "devDependencies": {
     "@types/react": "latest",
